@@ -21,6 +21,13 @@ Our team will review your application based on the following criteria:
 
 Your test must be sent as a public repository link.
 
+## Minimum requirements
+
+- Latest stable version of PHP
+- Docker
+- Docker Compose
+- Framework is optional, but if you use it, please use a latest stable version and preferably Laravel or Symfony
+
 ## AI Driven Development
 
 You are encouraged to use AI tools to assist in your development process. However, please ensure that you understand the code you are producing and can explain your design decisions. You are also required to document your AI usage in the `AI_DEVELOPMENT_LOG.md` file, along with a brief description of how you used AI to develop the application in the `README.md` file. You don't need to share the AI responses.
